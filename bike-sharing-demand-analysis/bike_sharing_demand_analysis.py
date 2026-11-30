@@ -41,6 +41,9 @@ print("Hourly rental counts consistent:",
       (hours_data["cnt"] ==
        hours_data["casual"] + hours_data["registered"]).all())
 
+print("Daily missing values:", days_data.isna().sum().sum())
+print("Hourly missing values:", hours_data.isna().sum().sum())
+
 # Year-over-year rental growth
 average_daily_rentals = days_data.groupby("yr").agg(
     casual_average=("casual", "mean"),

@@ -4,7 +4,8 @@
 
 UCI Machine Learning Repository — Bike Sharing Dataset
 
-- Authors: Hadi Fanaee-T and João Gama
+- Dataset creator: Hadi Fanaee-T
+- Associated research paper authors: Hadi Fanaee-T and João Gama
 - Observation period: 2011–2012
 - Original system: Capital Bikeshare, Washington, DC
 - License: Creative Commons Attribution 4.0 International

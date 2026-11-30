@@ -379,6 +379,7 @@ reasoning can work together to support decision-making.
 
 The script generates three figures in the figures directory
 and prints the principal validation and numerical results.
+The analysis was developed and executed using Python 3.13.3.
 
 ## 14. Attribution
 
