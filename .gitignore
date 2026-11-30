@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS files
+.DS_Store
+
+# Local datasets
+**/data/*
+!**/data/README.md
+
+# Credentials and licenses
+.env
+.env.*
+*.lic
